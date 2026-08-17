@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Shift & Shine - House shifting and cleaning services in Wardha and across cities.">
+<title>Shift & Shine | Move Easy. Live Clean.</title>
+<style>
+:root{--black:#111;--dark:#1b1b1b;--gray:#666;--light:#f6f6f4;--line:#e7e7e4;--white:#fff}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:Inter,Arial,sans-serif;color:var(--black);background:#fff;line-height:1.6}
+a{text-decoration:none;color:inherit}.wrap{width:min(1140px,92%);margin:auto}
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{height:74px;display:flex;align-items:center;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:10px;font-weight:900;font-size:22px}.mark{width:38px;height:38px;border:2px solid #111;border-radius:11px;display:grid;place-items:center;font-size:18px}
+nav{display:flex;gap:26px;font-size:14px;font-weight:700}nav a:hover{opacity:.55}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 20px;border-radius:12px;font-weight:800;border:1px solid #111;transition:.25s;cursor:pointer}
+.btn-dark{background:#111;color:#fff}.btn-dark:hover{background:#333;transform:translateY(-2px)}
+.btn-white{background:#fff;color:#111}.btn-white:hover{background:#f2f2f2}
+.hero{padding:88px 0 80px;background:radial-gradient(circle at 85% 20%,#ededeb 0,transparent 30%),linear-gradient(#fff,#f8f8f6)}
+.hero-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:60px;align-items:center}
+.tag{display:inline-block;border:1px solid #dcdcd8;background:#fff;border-radius:100px;padding:7px 13px;font-size:12px;font-weight:900;letter-spacing:1px;margin-bottom:20px}
+h1{font-size:clamp(46px,7vw,76px);line-height:.98;letter-spacing:-4px;margin-bottom:23px}h1 span{color:#777}
+.hero p{font-size:18px;color:#666;max-width:650px;margin-bottom:28px}.actions{display:flex;gap:12px;flex-wrap:wrap}
+.visual{background:#111;color:#fff;border-radius:30px;padding:32px;min-height:440px;position:relative;overflow:hidden;box-shadow:0 25px 70px #0002}
+.visual:after{content:"";position:absolute;width:250px;height:250px;border:1px solid #555;border-radius:50%;right:-80px;top:-80px}
+.visual .big{font-size:82px}.visual h2{font-size:32px;margin-top:70px}.visual p{font-size:15px;color:#bbb}
+.mini{display:flex;gap:10px;margin-top:22px}.mini div{background:#252525;border-radius:14px;padding:13px 16px;flex:1}.mini b{display:block;font-size:20px}.mini small{color:#aaa}
+section{padding:88px 0}.eyebrow{text-transform:uppercase;letter-spacing:1.8px;font-size:12px;font-weight:900;color:#777}
+.head{max-width:690px;margin-bottom:42px}.head h2{font-size:44px;letter-spacing:-2px;line-height:1.1;margin:8px 0 12px}.head p{color:#666}
+.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}.service{border:1px solid var(--line);border-radius:24px;padding:32px;background:#fff;transition:.25s}.service:hover{transform:translateY(-6px);box-shadow:0 18px 45px #0000000d}
+.icon{font-size:40px}.service h3{font-size:25px;margin:13px 0 8px}.service p{color:#666}.service ul{padding-left:20px;margin-top:15px;color:#555}.service li{margin:5px 0}
+.light{background:var(--light)}
+.packages{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.package{border:1px solid var(--line);border-radius:22px;padding:27px;background:#fff}.package.featured{background:#111;color:#fff;transform:translateY(-8px)}.package h3{font-size:22px}.price{font-size:31px;font-weight:900;margin:10px 0}.package p{color:#777;font-size:14px}.featured p{color:#bbb}.package ul{list-style:none;margin:18px 0}.package li{margin:9px 0;font-size:14px}.package li:before{content:"✓ ";font-weight:900}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.step{padding:28px;border:1px solid var(--line);border-radius:20px}.num{width:43px;height:43px;background:#111;color:#fff;border-radius:50%;display:grid;place-items:center;font-weight:900;margin-bottom:15px}.step p{color:#666}
+.reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.review{padding:25px;border:1px solid var(--line);border-radius:20px}.stars{letter-spacing:3px}.review p{margin:13px 0;color:#555}.review b{font-size:14px}
+.quote{display:grid;grid-template-columns:.8fr 1.2fr;gap:40px}.quote-box{background:#111;color:#fff;border-radius:25px;padding:34px}.quote-box h2{font-size:36px;line-height:1.1;margin:9px 0}.quote-box p{color:#bbb;margin:12px 0 25px}.contact{display:grid;gap:10px}.contact a{background:#252525;padding:12px;border-radius:10px}
+form{display:grid;gap:13px}label{font-size:12px;font-weight:900}input,select,textarea{width:100%;padding:14px;border:1px solid #ddd;border-radius:11px;font:inherit;background:#fff}textarea{min-height:110px;resize:vertical}
+.faq{display:grid;gap:12px;max-width:850px}.faq details{border:1px solid var(--line);border-radius:14px;padding:17px 20px}.faq summary{font-weight:800;cursor:pointer}.faq p{color:#666;margin-top:10px}
+.cta{background:#111;color:#fff;border-radius:28px;padding:55px;text-align:center}.cta h2{font-size:43px;letter-spacing:-2px}.cta p{color:#bbb;margin:10px 0 25px}
+footer{background:#111;color:#fff;padding:35px 0;border-top:1px solid #333}.foot{display:flex;justify-content:space-between;gap:20px}.foot p{color:#aaa;font-size:13px}
+.float{position:fixed;right:19px;bottom:19px;width:58px;height:58px;background:#111;color:#fff;border-radius:50%;display:grid;place-items:center;font-size:25px;box-shadow:0 10px 30px #0003;z-index:50}
+@media(max-width:850px){nav{display:none}.hero-grid,.quote{grid-template-columns:1fr}.packages,.reviews,.steps{grid-template-columns:1fr}.featured{transform:none!important}.hero{padding:60px 0}.visual{min-height:350px}section{padding:65px 0}.head h2{font-size:35px}.cta{padding:38px 22px}.cta h2{font-size:34px}.foot{flex-direction:column}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#"><span class="mark">S</span> Shift & Shine</a>
+<nav><a href="#services">Services</a><a href="#packages">Packages</a><a href="#process">Process</a><a href="#reviews">Reviews</a><a href="#quote">Contact</a></nav>
+<a class="btn btn-dark" href="tel:+918390691038">Call Now</a>
+</div></header>
+
+<main>
+<section class="hero">
+<div class="wrap hero-grid">
+<div><span class="tag">WARDHA • MAHARASHTRA • OTHER CITIES</span>
+<h1>Move easy.<br><span>Live clean.</span></h1>
+<p>Professional <b>house shifting and cleaning services</b> for homes, flats and offices. Simple booking, careful handling and a cleaner finish.</p>
+<div class="actions"><a class="btn btn-dark" href="tel:+918390691038">📞 8390691038</a><a class="btn btn-white" target="_blank" href="https://wa.me/918390691038?text=Hi%20Shift%20%26%20Shine,%20I%20need%20a%20quote.">💬 WhatsApp</a></div></div>
+<div class="visual"><div class="big">📦 ✨</div><h2>Shift & Shine</h2><p>One trusted team for shifting and cleaning.</p><div class="mini"><div><b>2</b><small>Services</small></div><div><b>24/7</b><small>Enquiry</small></div><div><b>All</b><small>Cities</small></div></div></div>
+</div></section>
+
+<section id="services"><div class="wrap"><div class="head"><div class="eyebrow">Our services</div><h2>Everything you need for a smoother move.</h2><p>From packing and shifting to deep cleaning, we help you get the job done without the stress.</p></div>
+<div class="grid2">
+<div class="service"><div class="icon">📦</div><h3>House Shifting</h3><p>Careful and organized moving support for local and intercity household moves.</p><ul><li>Packing & unpacking</li><li>Loading & unloading</li><li>Furniture & household shifting</li><li>Local & outstation moves</li></ul></div>
+<div class="service"><div class="icon">🧹</div><h3>Cleaning Services</h3><p>Professional cleaning to make your home or property fresh, neat and ready.</p><ul><li>Deep home cleaning</li><li>Move-in / move-out cleaning</li><li>Kitchen & bathroom cleaning</li><li>Office & general cleaning</li></ul></div>
+</div></div></section>
+
+<section id="packages" class="light"><div class="wrap"><div class="head"><div class="eyebrow">Flexible packages</div><h2>Pick what fits your move.</h2><p>Final pricing depends on distance, property size and requirements. Contact us for an exact quote.</p></div>
+<div class="packages">
+<div class="package"><h3>Basic Clean</h3><div class="price">Get Quote</div><p>For regular home cleaning needs.</p><ul><li>Dusting</li><li>Floor cleaning</li><li>Kitchen & bathroom basics</li></ul><a class="btn btn-dark" href="#quote">Request Quote</a></div>
+<div class="package featured"><h3>Move & Clean</h3><div class="price">Get Quote</div><p>Ideal when you're shifting homes.</p><ul><li>Shifting support</li><li>Packing / unpacking options</li><li>Move-in / move-out cleaning</li></ul><a class="btn btn-white" href="#quote">Request Quote</a></div>
+<div class="package"><h3>Full Move</h3><div class="price">Get Quote</div><p>For larger or intercity moves.</p><ul><li>Complete shifting support</li><li>Loading & unloading</li><li>Customized requirements</li></ul><a class="btn btn-dark" href="#quote">Request Quote</a></div>
+</div></div></section>
+
+<section id="process"><div class="wrap"><div class="head"><div class="eyebrow">Simple process</div><h2>Book in three easy steps.</h2></div><div class="steps">
+<div class="step"><div class="num">1</div><h3>Tell us what you need</h3><p>Call or WhatsApp with your service, location and preferred date.</p></div>
+<div class="step"><div class="num">2</div><h3>Get your quote</h3><p>We understand the requirements and provide a suitable quote.</p></div>
+<div class="step"><div class="num">3</div><h3>We handle the work</h3><p>Our team arrives and gets the shifting or cleaning work started.</p></div>
+</div></div></section>
+
+<section id="reviews" class="light"><div class="wrap"><div class="head"><div class="eyebrow">Customer experience</div><h2>Built around trust.</h2><p>Use real customer reviews here once you start collecting them.</p></div><div class="reviews">
+<div class="review"><div class="stars">★★★★★</div><p>“Very helpful team and smooth service. They handled the work carefully.”</p><b>— Happy Customer</b></div>
+<div class="review"><div class="stars">★★★★★</div><p>“The cleaning was neat and the booking process was simple.”</p><b>— Happy Customer</b></div>
+<div class="review"><div class="stars">★★★★★</div><p>“Good option for shifting and cleaning in one place.”</p><b>— Happy Customer</b></div>
+</div></div></section>
+
+<section id="quote"><div class="wrap quote"><div class="quote-box"><div class="eyebrow">Start your enquiry</div><h2>Ready to move or clean?</h2><p>Send your details and we'll open WhatsApp with your enquiry already prepared.</p><div class="contact"><a href="tel:+918390691038">📞 8390691038</a><a target="_blank" href="https://wa.me/918390691038">💬 WhatsApp us</a><a href="#faq">❓ Frequently asked questions</a></div></div>
+<form onsubmit="sendQuote(event)">
+<div><label>NAME</label><input id="name" required placeholder="Your name"></div>
+<div><label>PHONE</label><input id="phone" required type="tel" placeholder="Your phone number"></div>
+<div><label>SERVICE</label><select id="service"><option>House Shifting</option><option>Cleaning Services</option><option>Both Shifting & Cleaning</option></select></div>
+<div><label>FROM / LOCATION</label><input id="location" required placeholder="Wardha or other city"></div>
+<div><label>PREFERRED DATE</label><input id="date" type="date"></div>
+<div><label>REQUIREMENT</label><textarea id="message" placeholder="Tell us about your house, items or cleaning requirement"></textarea></div>
+<button class="btn btn-dark" type="submit">Send Enquiry on WhatsApp →</button>
+</form></div></section>
+
+<section id="faq" class="light"><div class="wrap"><div class="head"><div class="eyebrow">FAQ</div><h2>Common questions.</h2></div><div class="faq">
+<details><summary>Do you provide service outside Wardha?</summary><p>Yes. We can handle enquiries for other cities too. Share your location and requirement for availability and pricing.</p></details>
+<details><summary>Can I book only cleaning?</summary><p>Yes. Cleaning can be booked separately without a shifting service.</p></details>
+<details><summary>How is the shifting price decided?</summary><p>Pricing can depend on distance, quantity of items, floor/lift access, packing requirements and other details. Contact us for a quote.</p></details>
+<details><summary>How do I book?</summary><p>Call 8390691038 or use the WhatsApp button and send your requirements.</p></details>
+</div></div></section>
+
+<section><div class="wrap"><div class="cta"><h2>Let's make your next move easier.</h2><p>House shifting or cleaning — Shift & Shine is ready to help.</p><a class="btn btn-white" target="_blank" href="https://wa.me/918390691038?text=Hi%20Shift%20%26%20Shine,%20I%20want%20to%20book%20a%20service.">Book on WhatsApp →</a></div></div></section>
+</main>
+
+<footer><div class="wrap foot"><div><strong>Shift & Shine</strong><p>House Shifting & Cleaning Services</p></div><p>© 2026 Shift & Shine. All rights reserved.</p></div></footer>
+<a class="float" target="_blank" href="https://wa.me/918390691038?text=Hi%20Shift%20%26%20Shine,%20I%20need%20a%20quote." aria-label="WhatsApp">💬</a>
+
+<script>
+function sendQuote(e){
+e.preventDefault();
+const n=document.getElementById('name').value,p=document.getElementById('phone').value,s=document.getElementById('service').value,l=document.getElementById('location').value,d=document.getElementById('date').value,m=document.getElementById('message').value;
+const text=`Hi Shift & Shine!%0A%0AName: ${encodeURIComponent(n)}%0APhone: ${encodeURIComponent(p)}%0AService: ${encodeURIComponent(s)}%0ALocation: ${encodeURIComponent(l)}%0APreferred Date: ${encodeURIComponent(d||'Not specified')}%0ARequirement: ${encodeURIComponent(m||'Not specified')}`;
+window.open(`https://wa.me/918390691038?text=${text}`,'_blank');
+}
+</script>
+</body>
+</html>
